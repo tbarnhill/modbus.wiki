@@ -1,5 +1,7 @@
 Modbus is a data communication protocol. 
 
+<ref>https://en.m.wikipedia.org/wiki/Modbus</ref>
+
 == History ==
 == References ==
-https://en.m.wikipedia.org/wiki/Modbus
+<references/>
