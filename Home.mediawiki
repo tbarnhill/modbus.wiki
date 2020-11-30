@@ -1,0 +1,3 @@
+Modbus is a data communication protocol<ref>https://en.m.wikipedia.org/wiki/Modbus</ref>
+==References==
+<references/>
